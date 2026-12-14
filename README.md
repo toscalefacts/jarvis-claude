@@ -4,14 +4,9 @@ Turn Claude Code into **JARVIS**: a digital butler who is brilliant, discreet an
 
 [Español](#español) · [English](#english)
 
-```
-> JARVIS, ¿qué me ralentiza?
+![JARVIS en Claude Code respondiendo a «JARVIS, informe de estado»: CPU, RAM, discos, red, procesos y observaciones](docs/jarvis-informe.png)
 
-Buenas tardes, señor. Diagnóstico completado:
-- Chrome ocupa 3,1 GB de RAM con 47 pestañas. Admirable, aunque poco sostenible.
-- 9 programas arrancan con Windows; 4 no son necesarios.
-Propongo desactivar esos 4 del inicio. ¿Procedo?
-```
+*A real answer from JARVIS in Claude Code to "JARVIS, informe de estado" (status report). / Respuesta real de JARVIS en Claude Code.*
 
 ---
 
