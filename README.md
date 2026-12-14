@@ -4,9 +4,9 @@ Turn Claude Code into **JARVIS**: a digital butler who is brilliant, discreet an
 
 [Español](#español) · [English](#english)
 
-![JARVIS en Claude Code respondiendo a «JARVIS, informe de estado»: CPU, RAM, discos, red, procesos y observaciones](docs/jarvis-informe.png)
+![JARVIS interface: clock and weather, CPU/RAM/disk diagnostics, animated core, conversation and executed protocols](docs/jarvis-hud.png)
 
-*A real answer from JARVIS in Claude Code to "JARVIS, informe de estado" (status report). / Respuesta real de JARVIS en Claude Code.*
+*The author's personal JARVIS dashboard, running on Claude Code. This repo gives you the personality and safety protocols, which work in any Claude Code. / El panel personal del autor; este repositorio incluye la personalidad y los protocolos.*
 
 ---
 
